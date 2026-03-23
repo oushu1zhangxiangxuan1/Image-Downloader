@@ -4,6 +4,8 @@
 
 ## [中文说明](https://github.com/sczhengyabin/Image-Downloader/blob/master/README_zh.md)
 
+https://blog.csdn.net/weixin_46477226/article/details/124214136
+
 ## 1. Introdoction
 
 Crawl and download images using Selenium
